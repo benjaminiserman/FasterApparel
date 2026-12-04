@@ -26,7 +26,7 @@
 				File.WriteAllText(VersionDir, CurrentVersion);
 			}
 
-			new Harmony("winggar.fasterapparel").PatchAll();
+			new Harmony("winggar.fasterapparel").PatchAll(typeof(FasterApparelMod).Assembly);
 		}
 
 		public override void DoSettingsWindowContents(Rect inRect)
